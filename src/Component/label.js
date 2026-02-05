@@ -1,0 +1,3 @@
+export const Label =({value})=>{
+    return <label>{value}</label>
+}
