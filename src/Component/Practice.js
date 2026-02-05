@@ -1566,11 +1566,12 @@ const RegistrationForm = () => {
         confirmPassword: '',
     });
 
+    console.log('succesfully done git project')
 
     const [errors, setErrors] = useState({});
     const [isSubmitted, setIsSubmitted] = useState(false);
 
-   
+
     const handleChange = (e) => {
         setFormData({ ...formData, [e.target.name]: e.target.value })
     }
@@ -1586,21 +1587,21 @@ const RegistrationForm = () => {
             errors.username = 'Username must be between 4 and 24 characters';
         }
 
-      
+
         if (!data.email.trim()) {
             errors.email = 'Email is required';
         } else if (!/\S+@\S+\.\S+/.test(data.email)) {
             errors.email = 'Email address is invalid';
         }
 
-  
+
         if (data.password == '') {
             errors.password = 'Password is required';
         } else if (data.password.length < 8) {
             errors.password = 'Password must be 8 characters or more';
         }
 
-     
+
         if (!data.confirmPassword) {
             errors.confirmPassword = 'Confirm password is required';
         } else if (data.confirmPassword !== data.password) {
