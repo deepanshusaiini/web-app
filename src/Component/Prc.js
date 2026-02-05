@@ -724,3 +724,8 @@
 //         </div>
 //     );
 // }
+
+
+const handleAlert = () => {
+    alert(' its prc')
+}
